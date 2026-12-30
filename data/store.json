@@ -1,0 +1,369 @@
+{
+  "settings": {
+    "businessName": "HAFIZ TRADERS",
+    "shopName": "Al Rehman Garments Shop",
+    "whatsappNumber": "03260293919",
+    "phone": "03224856601",
+    "email": "hafizalihamza343@gmail.com",
+    "address": "Main Market, Township Bazaar, Lahore, Pakistan.",
+    "social": {
+      "facebook": "https://www.facebook.com/share/1EUhHXUo68/"
+    },
+    "paymentMethods": [
+      "Cash on Delivery",
+      "JazzCash",
+      "EasyPaisa",
+      "NayaPay",
+      "Bank Transfer"
+    ],
+    "paymentDetails": {
+      "jazzcash": {
+        "accountTitle": "Ali Hamza",
+        "accountNumber": "03260293919",
+        "note": "Payment screenshot is mandatory for order confirmation. Please attach it after payment."
+      },
+      "easypaisa": {
+        "accountTitle": "Ali Hamza",
+        "accountNumber": "03114789471",
+        "note": "Payment screenshot is mandatory for order confirmation. Please attach it after payment."
+      },
+      "nayapay": {
+        "accountTitle": "Ali Hamza",
+        "accountNumber": "03260293919",
+        "note": "Payment screenshot is mandatory for order confirmation. Please attach it after payment."
+      },
+      "bank": {
+        "bankName": "Meezan Bank Limited",
+        "accountTitle": "Ali Hamza",
+        "accountNumber": "02320112614536",
+        "iban": "PK08MEZN0002320112614536",
+        "note": "Payment screenshot is mandatory for order confirmation. Please attach it after payment."
+      }
+    },
+    "shippingFee": 300
+  },
+  "categories": [
+    {
+      "id": "cat_baby",
+      "name": "Baby & Newborn",
+      "slug": "baby-newborn"
+    },
+    {
+      "id": "cat_boys",
+      "name": "Boys' Clothing",
+      "slug": "boys-clothing"
+    },
+    {
+      "id": "cat_girls",
+      "name": "Girls' Clothing",
+      "slug": "girls-clothing"
+    },
+    {
+      "id": "cat_sets",
+      "name": "Kids Clothing Sets",
+      "slug": "kids-clothing-sets"
+    },
+    {
+      "id": "cat_blankets",
+      "name": "Baby Blankets",
+      "slug": "baby-blankets"
+    },
+    {
+      "id": "cat_accessories",
+      "name": "Accessories",
+      "slug": "accessories"
+    },
+    {
+      "id": "cat_new",
+      "name": "New Arrivals",
+      "slug": "new-arrivals"
+    }
+  ],
+  "products": [
+    {
+      "id": "p_baby_romper",
+      "name": "Soft Cotton Baby Romper Set",
+      "categoryId": "cat_baby",
+      "price": 2490,
+      "oldPrice": 2990,
+      "description": "Soft breathable cotton romper set for newborns and babies. Comfortable for daily wear and gentle on sensitive skin.",
+      "sizes": [
+        "0-3M",
+        "3-6M",
+        "6-9M",
+        "9-12M"
+      ],
+      "colors": [
+        "Sky Blue",
+        "Cream",
+        "Pink"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 24,
+      "featured": true,
+      "bestSeller": true,
+      "newArrival": true,
+      "available": true,
+      "createdAt": 1798623503252
+    },
+    {
+      "id": "p_baby_suit",
+      "name": "Newborn Baby Suit 3-Piece",
+      "categoryId": "cat_baby",
+      "price": 3290,
+      "oldPrice": 3890,
+      "description": "Complete newborn baby suit with soft shirt, trouser and matching cap. Ideal for gifting and everyday comfort.",
+      "sizes": [
+        "0-3M",
+        "3-6M",
+        "6-9M"
+      ],
+      "colors": [
+        "White",
+        "Light Blue",
+        "Mint"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 18,
+      "featured": true,
+      "bestSeller": false,
+      "newArrival": true,
+      "available": true,
+      "createdAt": 1798623513252
+    },
+    {
+      "id": "p_boys_shirt",
+      "name": "Boys' Casual Cotton Shirt",
+      "categoryId": "cat_boys",
+      "price": 1890,
+      "oldPrice": 2290,
+      "description": "Comfortable boys casual shirt made from soft cotton. Suitable for school, outings and daily wear.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Navy",
+        "White",
+        "Olive"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 30,
+      "featured": true,
+      "bestSeller": true,
+      "newArrival": false,
+      "available": true,
+      "createdAt": 1798623523252
+    },
+    {
+      "id": "p_boys_set",
+      "name": "Boys' Shirt & Trouser Matching Set",
+      "categoryId": "cat_sets",
+      "price": 3990,
+      "oldPrice": 4590,
+      "description": "Smart matching shirt and trouser set for boys. Great for family functions, Eid and casual outings.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y",
+        "10-11Y"
+      ],
+      "colors": [
+        "Beige",
+        "Blue",
+        "Grey"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 16,
+      "featured": true,
+      "bestSeller": false,
+      "newArrival": true,
+      "available": true,
+      "createdAt": 1798623533252
+    },
+    {
+      "id": "p_girls_dress",
+      "name": "Floral Girls Frock Dress",
+      "categoryId": "cat_girls",
+      "price": 3490,
+      "oldPrice": 3990,
+      "description": "Beautiful floral frock dress for girls with soft lining and comfortable fit. Perfect for parties and Eid.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Floral Pink",
+        "Floral Blue"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 20,
+      "featured": true,
+      "bestSeller": true,
+      "newArrival": true,
+      "available": true,
+      "createdAt": 1798623543252
+    },
+    {
+      "id": "p_girls_set",
+      "name": "Girls' Top & Trouser Set",
+      "categoryId": "cat_girls",
+      "price": 2990,
+      "oldPrice": 3490,
+      "description": "Comfortable two-piece girls outfit with soft top and matching trouser for daily wear.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Peach",
+        "White",
+        "Purple"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 22,
+      "featured": false,
+      "bestSeller": true,
+      "newArrival": false,
+      "available": true,
+      "createdAt": 1798623553252
+    },
+    {
+      "id": "p_kids_set",
+      "name": "Kids' Daily Wear Clothing Set",
+      "categoryId": "cat_sets",
+      "price": 2790,
+      "oldPrice": 3190,
+      "description": "Soft and durable daily wear clothing set for kids. Easy to wash and comfortable all day.",
+      "sizes": [
+        "2-3Y",
+        "4-5Y",
+        "6-7Y",
+        "8-9Y"
+      ],
+      "colors": [
+        "Yellow",
+        "Teal",
+        "Grey"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 28,
+      "featured": false,
+      "bestSeller": false,
+      "newArrival": true,
+      "available": true,
+      "createdAt": 1798623563252
+    },
+    {
+      "id": "p_blanket",
+      "name": "Soft Baby Blanket",
+      "categoryId": "cat_blankets",
+      "price": 1590,
+      "oldPrice": 1890,
+      "description": "Warm and soft baby blanket suitable for newborn wrapping and cot use.",
+      "sizes": [
+        "Standard"
+      ],
+      "colors": [
+        "Cream",
+        "Blue",
+        "Pink"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 35,
+      "featured": true,
+      "bestSeller": true,
+      "newArrival": false,
+      "available": true,
+      "createdAt": 1798623573252
+    },
+    {
+      "id": "p_baby_cap",
+      "name": "Baby Cotton Cap Set",
+      "categoryId": "cat_accessories",
+      "price": 690,
+      "oldPrice": 890,
+      "description": "Soft cotton caps for babies. Available in gentle colors for everyday protection.",
+      "sizes": [
+        "0-6M",
+        "6-12M"
+      ],
+      "colors": [
+        "White",
+        "Blue",
+        "Pink"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 40,
+      "featured": false,
+      "bestSeller": false,
+      "newArrival": true,
+      "available": true,
+      "createdAt": 1798623583252
+    },
+    {
+      "id": "p_baby_booties",
+      "name": "Baby Booties Pair",
+      "categoryId": "cat_accessories",
+      "price": 790,
+      "oldPrice": 990,
+      "description": "Soft baby booties to keep little feet warm and comfortable.",
+      "sizes": [
+        "0-6M",
+        "6-12M"
+      ],
+      "colors": [
+        "Grey",
+        "Pink",
+        "Blue"
+      ],
+      "images": [
+        "/assets/product-placeholder.svg"
+      ],
+      "stock": 32,
+      "featured": false,
+      "bestSeller": true,
+      "newArrival": false,
+      "available": true,
+      "createdAt": 1798623593252
+    }
+  ],
+  "orders": [],
+  "messages": [],
+  "users": [
+    {
+      "id": "u_1798629053532_447d94",
+      "name": "Ali Hamza",
+      "email": "alihamzaarshad59@gmail.com",
+      "phone": "03086363092",
+      "passwordHash": "9dc37679e67e136a4f828d08b3236c34:d91933fd9675f2f370ae0d0d1fa236c91178ab46214ccb9a68672eef8910a87dd4c3e8301591543bce37fb7fc10dd24b3d988739cdf0cb38525b8e070b2697c9",
+      "createdAt": "2026-12-30T11:10:53.645Z"
+    }
+  ],
+  "notifications": []
+}
